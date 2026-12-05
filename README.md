@@ -23,7 +23,7 @@
 **CPU Scheduling Simulator** shows how an operating system picks the next process to run. You add processes (name, arrival time, burst time, priority, quantum), choose a scheduler and press **Run**. Two windows open: a colour-coded **CPU Usage** Gantt chart (JFreeChart) and a text log with the execution order, each process's **waiting** and **turnaround** time and their averages.
 
 <p align="center">
-  <img src="assets/main-window.png" alt="Main window: process list on the left, scheduler choice, Age and Context Switching on the right" width="700" />
+  <img src="assets/main-window.png" alt="Main window: process list on the left, scheduler choice, Age and Context Switching on the right" width="100%" />
 </p>
 
 ## ✨ Features
@@ -70,7 +70,7 @@ The sample workload from `starter.java`, entered in the GUI (Age 32, Context Swi
 **AGAT** produces this timeline (real screenshot) and these segment lines in the log:
 
 <p align="center">
-  <img src="assets/agat-gantt.png" alt="AGAT CPU Usage Gantt chart for P1 to P4" width="820" />
+  <img src="assets/agat-gantt.png" alt="AGAT CPU Usage Gantt chart for P1 to P4" width="100%" />
 </p>
 
 ```text
